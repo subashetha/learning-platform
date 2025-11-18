@@ -1,0 +1,110 @@
+<hr>
+                <div class="item-">
+                <img src="download (1).jpeg" alt="ml">
+                </div>
+                <a href="https://youtu.be/ukzFI9rgwfU?si=1L0p4tFS83DU-1WN">MACHINE LEARNIG</a>
+                <div id="para ">
+                <p style="font-size: large">Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy.</p>
+                
+             </div>
+                <br>
+                <div class="cen">
+                <img src="download (2).jpeg" alt="jfhsj">
+                <a href="https://youtu.be/y7Ci_H9bYEk?si=XIZcrCAveNnI66bc">EDITING</a>
+                <P style="font-size: large">Editing is a process that involves revising the content, organization, grammar, and presentation of a piece of writing. The purpose of editing is to ensure that your ideas are presented to your reader as clearly as possible. Proofreading focuses on checking for accuracy in smaller details of your work.</P>
+                </div>
+                <hr>
+                <br>
+                <img src="download (3).jpeg" alt="jh">
+                <a href="https://www.youtube.com/watch?v=C5GCFEMcIGQ&pp=ygUJd2hhdCBpcyBj">C PROGRAMMING</a>
+                <P>C is a general-purpose computer programming language. It was created in the 1970s by Dennis Ritchie, and remains very widely used and influential. By design, C's features cleanly reflect the capabilities of the targeted CPUs</P>
+                <img src="bm.jpeg">
+                <center>
+                <a href="https://www.youtube.com/watch?v=MZqx-wWNrZ4&pp=ygUQd2hhdCBpcyBidXNpbmVzcw%3D%3D">BUSINESS MANAGEMENT</a>
+                <P>Business ethics is a form of applied ethics or professional ethics, that examines ethical principles and moral or ethical problems that can arise in a business environment. It applies to all aspects of business conduct and is relevant to the conduct of individuals and entire organizations.</P>
+                </center>
+
+                  
+                <iframe class="item-2"  width="560" height="315" src="https://www.youtube.com/embed/9gGnTQTYNaE?si=HWtgYOuK_2wfBPJq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                <h1 style="font-size: x-large" style="font-style: italic">MACHINE LEARING👩🏽‍🔧</h1>
+             <P class="para-2">Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can effectively generalize and thus perform tasks without explicit instructions.[1] Recently, generative artificial neural networks have been able to surpass many previous approaches in performance.[2][3] Machine learning approaches have been applied to large language models, computer vision, speech recognition, email filtering, agriculture and medicine, where it is too costly to develop algorithms to perform the needed tasks.[4][5]</P>
+              <hr>
+              <br>
+              <a href="https://mail.google.com/mail/u/0/#inbox"> <button type="submit">Submit</button></a>
+              // script.js
+
+function registerUser() {
+    // Get the username and password from the form
+    var username = document.getElementById("username").value;
+    var password = document.getElementById("password").value;
+
+    // Check if the user is already registered (you can replace this with your actual logic)
+    var isUserRegistered = checkUserRegistration(username);
+
+    // Display a message based on whether the user is registered or not
+    var statusMessage = document.getElementById("statusMessage");
+
+    if (isUserRegistered) {
+        statusMessage.innerHTML = "User already registered. Please login.";
+    } else {
+        statusMessage.innerHTML = "Registration successful!";
+        // You can add additional logic here, such as storing the user data
+    }
+}
+
+function checkUserRegistration(username) {
+    // Replace this with your actual logic to check if the user is registered
+    // For simplicity, we'll use a dummy function that always returns false
+    return false;
+}
+
+function displayStatus(message) {
+    // Display status message on the page
+    var statusMessage = document.getElementById("statusMessage");
+    statusMessage.innerHTML = message;
+    window.location.href ="cources.html";
+    function displayStatus(message) {
+        // Display status message on the page
+        var statusMessage = document.getElementById("statusMessage");
+        statusMessage.innerHTML = message;
+        window.location.href =
+    
+    
+        
+} 
+
+
+        </div>
+    </div>
+    :start
+    <hr>
+
+    <iframe  class="item-3" width="560" height="315" src="https://www.youtube.com/embed/y7Ci_H9bYEk?si=xNpeofScfUTr_4jT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <div class="para-3">
+    <h1 style="font-size: x-large" style="font-style: italic">EDITING🎥 </h1>
+    <p>Editing is the process of selecting and preparing written, visual, audible, or cinematic material used by a person or an entity to convey a message or information. The editing process can involve correction, condensation, organization, and many other modifications performed with an intention of producing a correct, consistent, accurate and complete piece of work.[1]
+
+       The editing process often begins with the author's idea for the work itself, continuing as a collaboration between the author and the editor as the work is created. Editing can involve creative skills, human relations and a precise set of methods.[2][3]</p>
+    </div>
+    <hr>
+    <br>
+
+    <iframe  class="item-4" width="560" height="315" src="https://www.youtube.com/embed/T3MusSv2zBQ?si=DdaXO45lbOIP61U4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <div class="para-4">
+       <h1 style="font-size: x-large" style="font-style: italic">C PROGRAMMING⌨️</h1> 
+       <P>C (pronounced /ˈsiː/ – like the letter c)[6] is a general-purpose computer programming language. It was created in the 1970s by Dennis Ritchie, and remains very widely used and influential. By design, C's features cleanly reflect the capabilities of the targeted CPUs. It has found lasting use in operating systems, device drivers, and protocol stacks, but its use in application software has been decreasing.[7] C is commonly used on computer architectures that range from the largest supercomputers to the smallest microcontrollers and embedded systems.</P>
+       <hr>
+           <br>
+           <iframe  class="item-5" width="560" height="315" src="https://www.youtube.com/embed/ywMM2lceNyA?si=-zobm6a04j4bctUW" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+           <div class="para-5">
+               <h1 style="font-size: x-large" style="font-style: italic">BUSNINESS MANAGEMENT📈</h1> 
+               <p>A sole proprietorship, also known as a sole trader, is owned by one person and operates for their benefit. The owner operates the business alone and may hire employees. A sole proprietor has unlimited liability for all obligations incurred by the business, whether from operating costs or judgments against the business. All assets of the business belong to a sole proprietor, including, for example, a computer infrastructure, any inventory, manufacturing equipment, or retail fixtures, as well as any real property owned by the sole proprietor.</p>
+
+           </div>
+    </div>
+
+    </div>
+      
+</body>
+
+</html>

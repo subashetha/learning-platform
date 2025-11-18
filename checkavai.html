@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Management System</title>
+    <link rel="stylesheet" href="checkavai.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Pharmacy Management System</h1>
+        
+        <!-- Search Bar -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Search for medicines...">
+            <button type="button" onclick="searchMedicine()">Search</button>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filters">
+            <select id="category-filter">
+                <option value="">Filter by Category</option>
+                <option value="antibiotics">Antibiotics</option>
+                <option value="pain-relievers">Pain Relievers</option>
+            </select>
+            <select id="brand-filter">
+                <option value="">Filter by Brand</option>
+                <option value="brand1">Brand 1</option>
+                <option value="brand2">Brand 2</option>
+            </select>
+            <select id="availability-filter">
+                <option value="">Filter by Availability</option>
+                <option value="in-stock">In Stock</option>
+                <option value="out-of-stock">Out of Stock</option>
+            </select>
+        </div>
+
+        <!-- Medicine List -->
+        <div id="medicine-list">
+            <!-- Example Medicine Item -->
+            <div class="medicine-item">
+                <h3>Medicine Name: Paracetamol</h3>
+                <p>Dosage Form: Tablet</p>
+                <p>Quantity Available: 20</p>
+                <p>Price: $5.00</p>
+                <button onclick="viewDetails('Paracetamol')">View Details</button>
+            </div>
+            <!-- More medicines will go here -->
+        </div>
+
+        <!-- Notification Section -->
+        <div id="notifications"></div>
+
+    </div>
+
+    <!-- Modal for Detailed View -->
+    <div id="medicine-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="medicine-name">Medicine Name</h2>
+            <p id="medicine-description">Description: This is a detailed description of the medicine.</p>
+            <p id="medicine-side-effects">Side Effects: Nausea, headache.</p>
+            <p id="medicine-usage">Usage Instructions: Take 1 tablet every 8 hours.</p>
+            <p id="medicine-manufacturer">Manufacturer: PharmaCo</p>
+        </div>
+    </div>
+
+    <script src="checkavai.js"></script>
+</body>
+</html>

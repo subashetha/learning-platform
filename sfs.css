@@ -1,0 +1,256 @@
+.zigzag-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    width: 80%;
+    <div class="courses">
+        <centre>
+        <h2>Featured Courses</h2>
+        </centre>
+        <div class="zigzag-container">
+            <div class="grid-item">
+                
+                <h3>data science</h3>
+            <p>Data science is the study of data to extract meaningful insights for business. It is a multidisciplinary approach that combines principles and practices from the fields of mathematics, statistics, artificial intelligence, and computer engineering to analyze large amounts of data.</p>
+            </div>
+        <div class="grid-item">
+            <img src="course1.jpg" alt="Course 1 Image">
+            
+        </div>
+        <br>
+
+        <div class="grid-item">
+            <img src="alt="Course 2 Image">
+            <h3>machine learning</h3>
+            <p> Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy.</p>
+        </div>
+        <br>
+
+        <div class="grid-item">
+        <img src="course2.jpg" alt="Course 2 Image">
+        <h3>machine learning</h3>
+        <p> Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy.</p>
+    </div>
+    <br>
+        <div class="course4">
+            <img src="grid-item" alt="Course 4 Image">
+            <h3>editing</h3>
+            <p>Video editing software serves a lot of purposes, such as filmmaking, audio commentary, and general editing of video content. In NLE software, the user manipulates sections of video, images, and audio on a sequence. These clips can be trimmed, cut, and manipulated in many different ways.</p>
+        </div>
+        <br>
+
+        <div class="course5">
+            <img src="gird-item" alt="Course 5 Image">
+            <h3>busniess management</h3>
+            <p>The term business refers to an organization or enterprising entity engaged in commercial, industrial, or professional activities. The purpose of a business is to organize some sort of economic production of goods or services.</p>
+        </div>
+    </div>
+
+</head>
+<body>
+    
+</body>
+</html>
+.zigzag-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    width: 80%;
+}
+.zigzag-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 80px;
+    width: 80%;
+}
+
+
+
+.grid-item {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+<div class="hero">
+<h1>Welcome to our Learning Portal</h1>
+<p>Unlock your potential with our diverse range of courses.</p>
+</div>
+
+<div class="cta">
+<h2>Enroll Now and Start Learning!</h2>
+<p>Choose from our extensive list of courses and kickstart your learning journey today.</p>
+<a href="enroll.html"><button>Enroll Now</button></a>
+</div>
+
+<div class="features">
+<div class="feature">
+    <h3>Expert Instructors</h3>
+    <p>Learn from industry experts with real-world experience.</p>
+</div>
+<div class="feature">
+    <h3>Flexible Learning</h3>
+    <p>Study at your own pace with our flexible online courses.</p>
+</div>
+<div class="feature">
+    <h3>Interactive Content</h3>
+    <p>Engage with interactive content and quizzes for effective learning.</p>
+</div>
+</div>
+
+
+<footer>
+<p>&copy; 2023 Learning Portal. All rights reserved.</p>
+</footer
+<video autoplay loop muted inline class="bg-img">
+<source src="pexels_videos_1723017 (2160p).mp4" type="video/mp4">
+</video>   
+<img src="logo.jpg" alt="logo">
+lign-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f4;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.zigzag-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-gap: 10px;
+    width: 80%;
+}
+
+.grid-item {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 2em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.grid-item img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.grid-item p {
+    margin: 0;
+    color: #fff;
+}
+
+/* Hover effect on images */
+.grid-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Hover effect on grid items */
+.grid-item:hover {
+    background-color: #555;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+<div class="grid-item">
+<img src="download (1).jpeg">
+<h3>machine learning</h3>
+<p> Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy.</p>
+
+</div>
+<div class="grid-item">
+<img src="download (2).jpeg" alt="Image 3">
+>
+</div>
+<div class="grid-item">
+<img src="download (3).jpeg" alt="yetho">
+<h3>machine learning</h3>
+<p> Machine learning is a branch of artificial intelligence (AI) and computer science which focuses on the use of data and algorithms to imitate the way that humans learn, gradually improving its accuracy.</p>
+</div>
+<div class="grid-item">
+<img src="bm.jpeg" alt="Image 5">
+<h3>editing</h3>
+<p>Video editing software serves a lot of purposes, such as filmmaking, audio commentary, and general editing of video content. In NLE software, the user manipulates sections of video, images, and audio on a sequence. These clips can be trimmed, cut, and manipulated in many different ways.</p>
+</div>
+</div>
+
+<footer>
+<p>&copy; 2023 Zigzag Layout. All rights reserved.</p>
+</footer>
+.body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 1000vh;
+    mg{
+        max-width: 50%;
+        float: left;
+        border: 3px solid #fff;
+        border-radius:10;
+        margin-right:0;
+        
+    }
+    .text box{
+        color: #fff;
+    
+    }
+    .text-box h2{
+        font-size: 45px;
+    }
+    .text-box p{
+        font-size: 16px;
+
+
+    }
+    // script.js
+    // script.js
+
+    function loginUser() {
+        // Get the username and password from the form
+        var username = document.getElementById("username").value;
+        var password = document.getElementById("password").value;
+    
+        // Check if username and password are not blank
+        if (username.trim() === "" || password.trim() === "") {
+            displayStatus("Username and password are required.");
+            return;
+        }
+    
+        // Check if the user is registered (replace this with your actual authentication logic)
+        var isUserRegistered = checkUserRegistration(username, password);
+    
+        // Display a message based on whether the login is successful or not
+        if (isUserRegistered) {
+            displayStatus("Login successful!");
+    
+            // Redirect to another page (replace 'dashboard.html' with the actual page URL)
+            window.location.href = "home.html";
+        } else {
+            displayStatus("Invalid username or password. Please try again or register.");
+        }
+        function checkUserRegistration(username, password) {
+            // Get existing user data from local storage
+            var users = JSON.parse(localStorage.getItem('users')) || [];
+        
+            // Check if the username and password match any registered user
+            var isUserRegistered = users.some(function (user) {
+                return user.username === username && user.password === password;
+            });
+        
+            return isUserRegistered;
+      
+
+
+

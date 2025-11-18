@@ -1,0 +1,93 @@
+/* Reset some default styles */
+body, h1, h2, p {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+header, main, footer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+h1, h2 {
+    color: #333;
+
+}
+
+main {
+    background-color: #eee;
+}
+.P{
+    font-size: xx-large;
+}
+.logo{
+    float: right;
+    border-radius: 40%;
+}
+
+
+
+
+section {
+    margin-bottom: 20px;
+}
+
+.intro {
+    text-align: justify;
+}
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.member {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 15px;
+    text-align: center;
+    
+}
+
+
+.cta-button {
+    display: inline-block;
+    padding: 0.75em 1.5em;
+    background-color:aqua;
+    color: black;
+    border-color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    align-items: center;
+}
+
+.cta-button:hover {
+    background-color:slategrey;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+}

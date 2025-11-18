@@ -1,0 +1,96 @@
+
+
+.item-1{
+    float: left;
+    width: 10cm;
+    height: 7cm; 
+    margin-right: 2cm;
+    
+    
+}
+.para-1{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    height: 2cm;
+    width: auto;
+   
+    
+}
+.item-2{
+    
+    float:right;
+    width: 12cm;
+    height: 7cm;
+    margin-top: 2cm;
+    margin-left: 2cm;
+
+}
+.para-2{
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: last baseline;
+    align-content: last baseline;
+
+}
+.item-3{
+    float: left;
+    width: 10cm;
+    height: 7cm; 
+    
+    
+}
+.para-3{
+     
+    display: flex;
+    flex-direction: column;
+    justify-content: last baseline;
+    align-content: last baseline;
+
+
+}
+.item-4{
+    
+    padding-left: 8cm;
+    width: 5cm;
+    height: 7cm; 
+    
+}
+.para-4{
+     
+    display: flex;
+    flex-direction: column;
+    justify-content: last baseline;
+    align-content: last baseline;
+}
+.item-5{
+     
+    float: left;
+    width: 12cm;
+    height: 7cm;
+
+}
+
+.para-5{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+
+}
+
+
+
+<div class="flex-1">
+<h1 style="font-size: x-large" style="font-style: italic">DATA SCIENCE👩🏻‍💻</h1>
+<iframe class="item-1" width="560" height="315" src="https://www.youtube.com/embed/RBSUwFGa6Fk?si=SONDHjE_BrJwbaiv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<div class="para-1">
+<p style="font-size: large"> data science is the study of data to extract meaningful insights for business. It is a multidisciplinary approach that combines principles and practices from the fields of mathematics, statistics, artificial intelligence, and computer engineering to analyze large amounts of data.
+Data science combines math and statistics, specialized programming, advanced analytics, artificial intelligence (AI), and machine learning with specific subject matter expertise to uncover actionable insights hidden in an organization's data. These insights can be used to guide decision making and strategic planning.</p>
+</div>
+</div>
+
+<BR>
+
+<br>

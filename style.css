@@ -1,0 +1,110 @@
+
+    
+* {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.ome{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #f4f4f4;
+}
+.banner {
+   width: 100%;
+   height: 100vh;
+   background-image: linear-gradient(rgba(0,0,0,0.40),rgba(0,0,0,0.40));
+   background-position: center;
+   background-size: centre;
+  }
+  .backgroundVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+  }
+.navbar {
+    width: 90%;
+    padding: 30px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between ;
+}
+.logo{
+    width: 160px;
+    margin-top: -10px;
+    cursor: pointer;
+}
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 20px ;
+}
+.navbar ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: #f4f4f4;
+    font-weight: 600;
+    padding: 15px;
+
+}
+.li a:hover{
+    background: #f4f4f4;
+    transition: 0.5s;
+
+}
+.navbar a:hover{
+    color:black;
+}
+.content{
+    width:100%;
+    position: absolute;
+    color: #f4f4f4;
+    top: 45%;
+    transform: translateY(-50%);
+    text-align: center;
+}
+.content hi{
+    margin-top: 80px;
+    font-size: 90px;
+    font-weight: 800;
+}
+.button{
+    width: 200px;
+    padding: 15px;
+    margin: 20px 5px;
+    text-align: center;
+    border-radius: 25px;
+    color: black;
+    border: 2px;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.button:hover{
+    background: rgb(0,155,266);
+    transition: 0.5;
+    color: #f4f4f4;
+}
+.banner video{
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: -1;
+}
+@media(min-aspect-ratio:16/9){
+.banner video{
+width: 0;
+height: auto;
+}
+}
+
+
+
+
+
+
+

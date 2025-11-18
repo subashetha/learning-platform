@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Bill</title>
+    <link rel="stylesheet" href="bill.css">
+</head>
+<body>
+    <div class="bill-container">
+        <header class="bill-header">
+            <div class="header-left">
+                <h1>Pharmacy Name</h1>
+                <p>123 Health Street, Wellness City</p>
+                <p>Contact: +123456789 | Email: info@pharmacy.com</p>
+            </div>
+            <div class="header-right">
+                <p><strong>Bill No:</strong> <span id="bill-number">Loading...</span></p>
+                <p><strong>Date of Issue:</strong> <span id="bill-date">Loading...</span></p>
+            </div>
+        </header>
+
+        <section class="customer-info">
+            <h2>Customer Information</h2>
+            <p><strong>Name:</strong> <span id="customer-name">Loading...</span></p>
+            <p><strong>Contact:</strong> <span id="customer-contact">Loading...</span></p>
+            <p><strong>Shipping Address:</strong> <span id="customer-address">Loading...</span></p>
+        </section>
+
+        <section class="ordered-medicines">
+            <h2>Ordered Medicines</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Medicine Name</th>
+                        <th>Dosage Form</th>
+                        <th>Quantity</th>
+                        <th>Unit Price</th>
+                        <th>Total Price</th>
+                    </tr>
+                </thead>
+                <tbody id="medicines-table-body">
+                    <!-- Medicine rows will be populated here -->
+                </tbody>
+            </table>
+        </section>
+
+        <section class="price-summary">
+            <p><strong>Subtotal:</strong> <span id="subtotal">Loading...</span></p>
+            <p><strong>Taxes (5%):</strong> <span id="taxes">Loading...</span></p>
+            <p><strong>Discount (10%):</strong> <span id="discount">Loading...</span></p>
+            <p><strong>Total Amount Due:</strong> <span class="total" id="total-amount">Loading...</span></p>
+        </section>
+
+        <section class="payment-method">
+            <h2>Payment Method</h2>
+            <form id="payment-form">
+                <div>
+                    <label for="payment-method">Select Payment Method:</label>
+                    <select id="payment-method" required>
+                        <option value="" disabled selected>Select a method</option>
+                        <option value="credit-card">Credit/Debit Card</option>
+                        <option value="cash">Cash on Delivery</option>
+                        <option value="insurance">Insurance Claims</option>
+                    </select>
+                </div>
+                <div id="credit-card-details" class="payment-details" style="display: none;">
+                    <label for="card-number">Card Number:</label>
+                    <input type="text" id="card-number" placeholder="1234-5678-9012-3456" maxlength="19" />
+                    <label for="expiry-date">Expiry Date:</label>
+                    <input type="text" id="expiry-date" placeholder="MM/YY" maxlength="5" />
+                    <label for="cvv">CVV:</label>
+                    <input type="text" id="cvv" placeholder="123" maxlength="3" />
+                </div>
+                <button type="submit">Submit Order</button>
+            </form>
+        </section>
+
+        <div class="button-group">
+            <button onclick="window.print()">Print Bill</button>
+            <button onclick="saveAsPDF()">Save as PDF</button>
+        </div>
+    </div>
+
+    <script>
+        // Fetch customer details, medicines, bill number, and date from the server
+        async function fetchBillDetails(billId) {
+            try {
+                // Fetch customer details
+                const customerResponse = await fetch(`/api/bills/${billId}/customer`);
+                const customer = await customerResponse.json();
+                document.getElementById('customer-name').textContent = customer.name;
+                document.getElementById('customer-contact').textContent = `${customer.email} | ${customer.phone}`;
+                document.getElementById('customer-address').textContent = customer.address;
+
+                // Fetch ordered medicines
+                const medicinesResponse = await fetch(`/api/bills/${billId}/medicines`);
+                const medicines = await medicinesResponse.json();
+
+                let total = 0;
+                const medicinesTableBody = document.getElementById('medicines-table-body');
+                medicines.forEach(medicine => {
+                    const quantity = medicine.quantity; // Ensure this is passed in the response
+                    const totalPrice = (medicine.price * quantity).toFixed(2);
+                    total += parseFloat(totalPrice);
+                    medicinesTableBody.innerHTML += `
+                        <tr>
+                            <td>${medicine.name}</td>
+                            <td>${medicine.dosageForm}</td>
+                            <td>${quantity}</td>
+                            <td>$${medicine.price.toFixed(2)}</td>
+                            <td>$${totalPrice}</td>
+                        </tr>
+                    `;
+                });
+
+                // Update price summary
+                document.getElementById('subtotal').textContent = `$${total.toFixed(2)}`;
+                const taxes = (total * 0.05).toFixed(2);
+                document.getElementById('taxes').textContent = `$${taxes}`;
+                const discount = (total * 0.10).toFixed(2);
+                document.getElementById('discount').textContent = `-$${discount}`;
+                const finalTotal = (total + parseFloat(taxes) - parseFloat(discount)).toFixed(2);
+                document.getElementById('total-amount').textContent = `$${finalTotal}`;
+
+                // Fetch bill number and date
+                const billDetailsResponse = await fetch(`/api/bills/${billId}`);
+                const billDetails = await billDetailsResponse.json();
+                document.getElementById('bill-number').textContent = billDetails.billNumber;
+                document.getElementById('bill-date').textContent = billDetails.issueDate;
+
+            } catch (error) {
+                console.error('Error fetching bill details:', error);
+            }
+        }
+
+        // Payment method selection handling
+        document.getElementById('payment-method').addEventListener('change', function () {
+            const cardDetails = document.getElementById('credit-card-details');
+            if (this.value === 'credit-card') {
+                cardDetails.style.display = 'block';
+            } else {
+                cardDetails.style.display = 'none';
+            }
+        });
+
+        // Call the function with a sample bill ID
+        fetchBillDetails(1); // Replace with actual bill ID
+    </script>
+</body>
+</html>

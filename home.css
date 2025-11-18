@@ -1,0 +1,58 @@
+
+
+.home {
+    text-align: center;
+    padding: 2 cm;
+    background-color: slategrey;
+    position: relative;
+    padding-bottom: 15cm;
+}
+
+.home h2 {
+    margin-bottom: 1em;
+}
+
+.home p {
+    color: whitesmoke;
+    max-width: 600px;
+    margin: 0 auto 2em;
+    
+    font-size: larger;
+}
+.women{
+    align-content: center;
+    float: left;
+    padding-left: 2cm;
+    
+    
+    max-width: 10cm;
+    height: 9cm;
+    border-radius: 75%;
+
+
+}
+.women2{
+    float: right;
+    padding-right: 2cm;
+    max-width: 10cm;
+    height: 9cm;
+    border-radius: 70%;
+
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 0.75em 1.5em;
+    background-color:aqua;
+    color: black;
+    border-color: black;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    align-items: center;
+}
+
+.cta-button:hover {
+    background-color: red;
+}

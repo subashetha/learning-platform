@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Order Form</title>
+    <link rel="stylesheet" href="order.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Pharmacy Order Form</h1>
+
+        <!-- Customer Details Section -->
+        <div class="section">
+            <h2>Customer Information</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <label for="customer-name">Customer Name <span class="required">*</span></label>
+                    <input type="text" id="customer-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-info">Contact Information (Phone/Email) <span class="required">*</span></label>
+                    <input type="text" id="contact-info" required>
+                </div>
+                <div class="form-group">
+                    <label for="shipping-address">Shipping Address <span class="required">*</span></label>
+                    <textarea id="shipping-address" rows="3" required></textarea>
+                </div>
+
+                <!-- Medicine Selection Section -->
+                <h2>Medicine Selection</h2>
+                <div class="form-group">
+                    <label for="medicine">Select Medicine <span class="required">*</span></label>
+                    <select id="medicine" required>
+                        <option value="">-- Select Medicine --</option>
+                        <option value="Paracetamol">Paracetamol - Rs.5</option>
+                        <option value="Ibuprofen">Ibuprofen - Rs.8</option>
+                        <option value="Amoxicillin">Amoxicillin - Rs.12</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="quantity">Quantity <span class="required">*</span></label>
+                    <input type="number" id="quantity" min="1" value="1" required>
+                </div>
+
+                <!-- Order Summary Section -->
+                <h2>Order Summary</h2>
+                <div class="summary">
+                    <p><strong>Selected Medicine:</strong> <span id="selected-medicine">-</span></p>
+                    <p><strong>Quantity:</strong> <span id="selected-quantity">-</span></p>
+                    <p><strong>Price per Item:</strong> $<span id="price-per-item">-</span></p>
+                    <p><strong>Total Price:</strong> $<span id="total-price">-</span></p>
+                </div>
+
+                <!-- Payment Method Section -->
+                <h2>Payment Method</h2>
+                <div class="form-group">
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="credit-card" required> Credit/Debit Card
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="cash-on-delivery" required> Cash on Delivery
+                    </label>
+                    <label class="payment-option">
+                        <input type="radio" name="payment-method" value="insurance" required> Insurance Claims
+                    </label>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-group">
+                    <button type="submit" class="submit-btn">Submit Order</button>
+                </div>
+
+                <!-- Error/Validation Messages -->
+                <div id="error-message" class="error-message"></div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('medicine').addEventListener('change', updateSummary);
+        document.getElementById('quantity').addEventListener('input', updateSummary);
+        document.getElementById('order-form').addEventListener('submit', validateForm);
+
+        const medicinePrices = {
+            "Paracetamol": 5,
+            "Ibuprofen": 8,
+            "Amoxicillin": 12
+        };
+
+        function updateSummary() {
+            const selectedMedicine = document.getElementById('medicine').value;
+            const quantity = document.getElementById('quantity').value;
+            if (selectedMedicine && quantity > 0) {
+                document.getElementById('selected-medicine').textContent = selectedMedicine;
+                document.getElementById('selected-quantity').textContent = quantity;
+                const pricePerItem = medicinePrices[selectedMedicine];
+                document.getElementById('price-per-item').textContent = pricePerItem;
+                document.getElementById('total-price').textContent = pricePerItem * quantity;
+            } else {
+                document.getElementById('selected-medicine').textContent = "-";
+                document.getElementById('selected-quantity').textContent = "-";
+                document.getElementById('price-per-item').textContent = "-";
+                document.getElementById('total-price').textContent = "-";
+            }
+        }
+
+        function validateForm(event) {
+            event.preventDefault();
+            const name = document.getElementById('customer-name').value;
+            const contact = document.getElementById('contact-info').value;
+            const address = document.getElementById('shipping-address').value;
+            const selectedMedicine = document.getElementById('medicine').value;
+
+            if (!name || !contact || !address || !selectedMedicine) {
+                document.getElementById('error-message').textContent = "Please fill in all required fields.";
+                return;
+            }
+            alert("Order successfully submitted!");
+        }
+    </script>
+</body>
+</html>
